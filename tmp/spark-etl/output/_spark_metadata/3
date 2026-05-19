@@ -1,0 +1,2 @@
+v1
+{"path":"file:///tmp/spark-etl/output/part-00000-c8b61924-192c-48e9-a0fc-ac738cb8488e-c000.snappy.parquet","size":710,"isDir":false,"modificationTime":1778679001601,"blockReplication":1,"blockSize":33554432,"action":"add"}

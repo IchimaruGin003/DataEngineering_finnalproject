@@ -1,0 +1,3 @@
+v1
+{"path":"file:///D:/labs/kafka-lab/tmp/datalake/curated/domain=iot/sensor_type=humidity/year=2026/month=5/day=14/part-00000-7ee87aec-efa7-48cb-b215-ef3c889cfe2e.c000.snappy.parquet","size":1584,"isDir":false,"modificationTime":1778732811141,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///D:/labs/kafka-lab/tmp/datalake/curated/domain=iot/sensor_type=temperature/year=2026/month=5/day=14/part-00001-d4d8b374-7a85-483f-babc-ae7ee31a9d3f.c000.snappy.parquet","size":1520,"isDir":false,"modificationTime":1778732810612,"blockReplication":1,"blockSize":33554432,"action":"add"}

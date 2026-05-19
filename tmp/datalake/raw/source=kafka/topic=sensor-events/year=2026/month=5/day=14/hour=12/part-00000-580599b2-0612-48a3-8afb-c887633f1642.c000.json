@@ -1,0 +1,4 @@
+{"json_str":"{\"sensor\": \"humidity\", \"value\": 34.35, \"unit\": \"%\", \"timestamp\": 1778732804351}"}
+{"json_str":"{\"sensor\": \"humidity\", \"value\": 31.56, \"unit\": \"%\", \"timestamp\": 1778732804800}"}
+{"json_str":"{\"sensor\": \"humidity\", \"value\": 38.12, \"unit\": \"%\", \"timestamp\": 1778732805025}"}
+{"json_str":"{\"sensor\": \"humidity\", \"value\": 16.84, \"unit\": \"%\", \"timestamp\": 1778732805241}"}

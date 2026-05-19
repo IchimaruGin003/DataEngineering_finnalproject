@@ -1,0 +1,9 @@
+{"json_str":"{\"sensor\": \"temperature\", \"value\": 10.75, \"unit\": \"C\", \"timestamp\": 1778732800768}"}
+{"json_str":"{\"sensor\": \"temperature\", \"value\": 14.2, \"unit\": \"C\", \"timestamp\": 1778732801243}"}
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 26.61, \"unit\": \"hPa\", \"timestamp\": 1778732801462}"}
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 10.42, \"unit\": \"hPa\", \"timestamp\": 1778732801692}"}
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 14.11, \"unit\": \"hPa\", \"timestamp\": 1778732801908}"}
+{"json_str":"{\"sensor\": \"temperature\", \"value\": 15.4, \"unit\": \"C\", \"timestamp\": 1778732802132}"}
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 32.93, \"unit\": \"hPa\", \"timestamp\": 1778732802354}"}
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 35.07, \"unit\": \"hPa\", \"timestamp\": 1778732802576}"}
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 38.25, \"unit\": \"hPa\", \"timestamp\": 1778732802799}"}

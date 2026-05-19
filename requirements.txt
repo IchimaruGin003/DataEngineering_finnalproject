@@ -1,0 +1,6 @@
+# Core dependencies for Kafka, Spark, API, and data processing
+kafka-python-ng==2.2.3
+pyspark==3.5.8
+flask==3.0.3
+pandas==2.2.2
+pyarrow==16.1.0

@@ -1,0 +1,4 @@
+v1
+{"path":"file:///D:/labs/kafka-lab/tmp/datalake/curated/domain=iot/sensor_type=humidity/year=2026/month=5/day=14/part-00000-ad82f0a9-c148-4dd2-b34e-3cb82b77b28e.c000.snappy.parquet","size":1520,"isDir":false,"modificationTime":1778732812014,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///D:/labs/kafka-lab/tmp/datalake/curated/domain=iot/sensor_type=pressure/year=2026/month=5/day=14/part-00001-8d989591-92f1-4d56-a5f2-03b96343ab5e.c000.snappy.parquet","size":1584,"isDir":false,"modificationTime":1778732812537,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///D:/labs/kafka-lab/tmp/datalake/curated/domain=iot/sensor_type=temperature/year=2026/month=5/day=14/part-00001-a2fed17f-1891-440a-b1dd-f9a9be6cdae1.c000.snappy.parquet","size":1554,"isDir":false,"modificationTime":1778732812547,"blockReplication":1,"blockSize":33554432,"action":"add"}

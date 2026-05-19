@@ -1,0 +1,2 @@
+{"json_str":"{\"sensor\": \"pressure\", \"value\": 10.27, \"unit\": \"hPa\", \"timestamp\": 1778732804126}"}
+{"json_str":"{\"sensor\": \"temperature\", \"value\": 31.23, \"unit\": \"C\", \"timestamp\": 1778732804575}"}

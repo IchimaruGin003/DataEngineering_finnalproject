@@ -1,0 +1,2 @@
+v1
+{"path":"file:///D:/labs/kafka-lab/tmp/datalake/curated/domain=iot/sensor_type=humidity/year=2026/month=5/day=14/part-00000-98f5e858-96bc-44ce-83dc-aeb446d1b102.c000.snappy.parquet","size":1520,"isDir":false,"modificationTime":1778732802939,"blockReplication":1,"blockSize":33554432,"action":"add"}
